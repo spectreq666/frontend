@@ -5,7 +5,7 @@ import { SidebarLogoShared, SidebarTitleShared } from '@shared/ui/sidebar'
 
 export const DASHBOARD_LINKS = {
     githubLink: 'https://github.com/remnawave/panel',
-    telegramLink: 'https://t.me/remnawave'
+    telegramLink: 'https://docs.rw/tg/remnawave'
 } as const
 
 type LayoutMainProps = Omit<React.ComponentProps<typeof AppShell.Main>, 'children'>

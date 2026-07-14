@@ -52,7 +52,7 @@ export function BrandingBlockComponent({ form }: IProps) {
                     classNames={{ input: styles.inputDark }}
                     key={form.key('brandingSettings.supportUrl')}
                     label={t('subpage-config-visual-editor.widget.support-url')}
-                    placeholder="https://t.me/support"
+                    placeholder="https://telegram.me/support"
                     required
                     {...form.getInputProps('brandingSettings.supportUrl')}
                 />

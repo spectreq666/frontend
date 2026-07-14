@@ -59,7 +59,7 @@ export function BuildInfoModal({ remnawaveMetadata, isNewVersionAvailable }: Bui
                         <Button
                             color="teal"
                             component="a"
-                            href="https://t.me/remnalog"
+                            href="https://docs.rw/tg/remnalog"
                             leftSection={<TbBrandTelegram size={14} />}
                             ml="auto"
                             radius="md"
@@ -215,7 +215,7 @@ export function BuildInfoModal({ remnawaveMetadata, isNewVersionAvailable }: Bui
                 <Button
                     color="cyan"
                     component="a"
-                    href="https://t.me/remnawave"
+                    href="https://docs.rw/tg/remnawave"
                     leftSection={<TbBrandTelegram size={16} />}
                     radius="md"
                     size="sm"
